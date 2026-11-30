@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:22:33+03:00",
+  "updated_at": "2026-11-30T07:41:57+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 183,
-  "sources_with_events_today": 60,
-  "sources_no_dated_events_today": 123,
+  "sources_reached_today": 178,
+  "sources_with_events_today": 63,
+  "sources_no_dated_events_today": 115,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 84,
-  "sources_failed_today": 7,
-  "events_extracted_today": 1470,
-  "new_events_added_today": 74,
-  "events_with_people_today": 56,
-  "events_in_catalog": 1834,
-  "events_with_multiple_sources": 200,
-  "events_with_images": 1743,
-  "images_checked_today": 52,
-  "image_pages_requested_today": 55,
-  "image_detail_links_followed_today": 5,
+  "sources_blocked_today": 87,
+  "sources_failed_today": 9,
+  "events_extracted_today": 1552,
+  "new_events_added_today": 92,
+  "events_with_people_today": 57,
+  "events_in_catalog": 1931,
+  "events_with_multiple_sources": 215,
+  "events_with_images": 1821,
+  "images_checked_today": 60,
+  "image_pages_requested_today": 62,
+  "image_detail_links_followed_today": 2,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 26,
-  "image_checks_blocked_today": 1,
+  "images_found_today": 21,
+  "image_checks_blocked_today": 11,
   "source_status_counts": {
-    "found": 60,
-    "no_events": 123,
+    "found": 63,
+    "no_events": 115,
     "needs_javascript": 0,
-    "blocked": 84,
-    "error": 7,
+    "blocked": 87,
+    "error": 9,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,8 +51,9 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 160,
+      "events": 164,
       "methods": [
+        "dated_listing",
         "detail_dated_page",
         "jsonld"
       ],
@@ -64,7 +65,7 @@
       "url": "https://live.mts.ru/moscow",
       "status": "found",
       "pages": 4,
-      "events": 84,
+      "events": 95,
       "methods": [
         "dated_listing"
       ],
@@ -87,7 +88,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 103,
+      "events": 102,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -101,7 +102,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 16,
+      "events": 21,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -330,7 +331,7 @@
       "url": "https://ermolova.ru/",
       "status": "found",
       "pages": 4,
-      "events": 6,
+      "events": 8,
       "methods": [
         "dated_listing"
       ],
@@ -567,8 +568,8 @@
       "name": "Театр.doc",
       "url": "https://teatrdoc.ru/",
       "status": "found",
-      "pages": 3,
-      "events": 1,
+      "pages": 4,
+      "events": 2,
       "methods": [
         "detail_dated_page"
       ],
@@ -622,7 +623,7 @@
       "url": "https://www.mmdm.ru/afisha/",
       "status": "found",
       "pages": 4,
-      "events": 68,
+      "events": 76,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -635,7 +636,7 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 9,
+      "events": 10,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -648,7 +649,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 83,
+      "events": 87,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -851,11 +852,12 @@
       "id": "SRC-074",
       "name": "Московский дворец молодежи МДМ",
       "url": "https://broadway-moscow.ru/mdm/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='broadway-moscow.ru', port=443): Read timed out. (read timeout=10)"
     },
     {
       "id": "SRC-075",
@@ -930,7 +932,7 @@
       "url": "https://kozlovclub.ru/",
       "status": "found",
       "pages": 3,
-      "events": 29,
+      "events": 37,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -945,7 +947,8 @@
       "pages": 3,
       "events": 74,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -1021,8 +1024,9 @@
       "url": "https://tau.place/",
       "status": "found",
       "pages": 3,
-      "events": 3,
+      "events": 4,
       "methods": [
+        "detail_dated_page",
         "jsonld"
       ],
       "priority": "B"
@@ -1065,7 +1069,7 @@
       "url": "https://bigcirk.moscow/events",
       "status": "found",
       "pages": 3,
-      "events": 12,
+      "events": 13,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -1088,9 +1092,10 @@
       "url": "https://circus.ru/",
       "status": "found",
       "pages": 3,
-      "events": 3,
+      "events": 4,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -1150,11 +1155,12 @@
       "id": "SRC-101",
       "name": "Татьяна Навка / Navka Show",
       "url": "https://navka.show/",
-      "status": "no_events",
-      "pages": 2,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-102",
@@ -1255,10 +1261,13 @@
       "id": "SRC-111",
       "name": "Мультимедиа Арт Музей МАММ",
       "url": "https://mamm.art/",
-      "status": "no_events",
+      "status": "found",
       "pages": 7,
-      "events": 0,
-      "methods": [],
+      "events": 14,
+      "methods": [
+        "dated_listing",
+        "detail_dated_page"
+      ],
       "priority": "A"
     },
     {
@@ -1320,7 +1329,7 @@
       "url": "https://garagemca.org/",
       "status": "found",
       "pages": 4,
-      "events": 2,
+      "events": 3,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -1374,21 +1383,23 @@
       "id": "SRC-122",
       "name": "Музей Востока",
       "url": "https://www.orientmuseum.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: SSLError"
     },
     {
       "id": "SRC-123",
       "name": "Музей музыки",
       "url": "https://music-museum.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-124",
@@ -1487,7 +1498,6 @@
       "pages": 4,
       "events": 2,
       "methods": [
-        "dated_listing",
         "detail_dated_page"
       ],
       "priority": "A"
@@ -1674,7 +1684,7 @@
       "name": "Боскофест Черешневый лес",
       "url": "https://bosco.ru/",
       "status": "no_events",
-      "pages": 2,
+      "pages": 1,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -1715,12 +1725,13 @@
       "id": "SRC-154",
       "name": "Фестиваль Современная музыка и медиа",
       "url": "https://www.electrotheatre.ru/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "status": "found",
+      "pages": 3,
+      "events": 3,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "B"
     },
     {
       "id": "SRC-155",
@@ -1817,11 +1828,12 @@
       "id": "SRC-164",
       "name": "Beat Film Festival",
       "url": "https://beatfilmfestival.ru/",
-      "status": "no_events",
-      "pages": 3,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-165",
@@ -2122,7 +2134,7 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 65,
+      "events": 69,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2213,12 +2225,12 @@
       "id": "SRC-201",
       "name": "Севкабель Порт",
       "url": "https://sevkabelport.ru/",
-      "status": "blocked",
+      "status": "error",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "error": "Перенаправление на другой домен или небезопасный URL"
     },
     {
       "id": "SRC-202",
@@ -2386,9 +2398,10 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 18,
+      "events": 21,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "C"
     },
@@ -2398,7 +2411,7 @@
       "url": "https://novat.ru/",
       "status": "found",
       "pages": 2,
-      "events": 21,
+      "events": 20,
       "methods": [
         "dated_listing"
       ],
@@ -2442,12 +2455,12 @@
       "id": "SRC-221",
       "name": "Концертный центр Сириус",
       "url": "https://concert.sirius.ru/",
-      "status": "error",
+      "status": "blocked",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "C",
-      "error": "Слишком большой ответ"
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-222",
@@ -2455,7 +2468,7 @@
       "url": "https://www.dram-teatr.ru/",
       "status": "found",
       "pages": 3,
-      "events": 8,
+      "events": 10,
       "methods": [
         "dated_listing"
       ],
@@ -2478,7 +2491,7 @@
       "url": "https://filarmonia39.ru/",
       "status": "found",
       "pages": 2,
-      "events": 8,
+      "events": 10,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2531,10 +2544,12 @@
       "id": "SRC-229",
       "name": "Шереметевский дворец / Музей музыки",
       "url": "https://theatremuseum.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 3,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "C"
     },
     {
@@ -2543,7 +2558,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 73,
+      "events": 74,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2557,7 +2572,7 @@
       "url": "https://concert.ru/",
       "status": "found",
       "pages": 3,
-      "events": 40,
+      "events": 42,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2610,7 +2625,7 @@
       "name": "Qtickets",
       "url": "https://qtickets.ru/",
       "status": "no_events",
-      "pages": 2,
+      "pages": 3,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2663,11 +2678,12 @@
       "id": "SRC-241",
       "name": "Продюсерский центр Бродвей Москва",
       "url": "https://broadway-moscow.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
     },
     {
       "id": "NEW-SRC-001",
@@ -2694,7 +2710,7 @@
       "name": "Покровка.Театр",
       "url": "https://pokrovka-teatr.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -2880,7 +2896,7 @@
       "url": "https://www.belcantofund.com/affiche/",
       "status": "found",
       "pages": 3,
-      "events": 29,
+      "events": 31,
       "methods": [
         "microdata"
       ],
@@ -2934,7 +2950,7 @@
       "name": "CoolConnections",
       "url": "https://www.coolconnections.ru/",
       "status": "no_events",
-      "pages": 2,
+      "pages": 1,
       "events": 0,
       "methods": [],
       "priority": "A"
