@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:28:39+03:00",
+  "updated_at": "2026-12-02T08:31:56+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 181,
-  "sources_with_events_today": 34,
-  "sources_no_dated_events_today": 147,
+  "sources_reached_today": 182,
+  "sources_with_events_today": 36,
+  "sources_no_dated_events_today": 146,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 85,
-  "sources_failed_today": 8,
-  "events_extracted_today": 661,
-  "new_events_added_today": 188,
-  "events_with_people_today": 38,
-  "events_in_catalog": 873,
-  "events_with_multiple_sources": 133,
-  "events_with_images": 831,
-  "images_checked_today": 60,
-  "image_pages_requested_today": 60,
-  "image_detail_links_followed_today": 0,
+  "sources_blocked_today": 83,
+  "sources_failed_today": 9,
+  "events_extracted_today": 663,
+  "new_events_added_today": 60,
+  "events_with_people_today": 41,
+  "events_in_catalog": 935,
+  "events_with_multiple_sources": 134,
+  "events_with_images": 893,
+  "images_checked_today": 30,
+  "image_pages_requested_today": 32,
+  "image_detail_links_followed_today": 2,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 36,
-  "image_checks_blocked_today": 0,
+  "images_found_today": 16,
+  "image_checks_blocked_today": 3,
   "source_status_counts": {
-    "found": 34,
-    "no_events": 147,
+    "found": 36,
+    "no_events": 146,
     "needs_javascript": 0,
-    "blocked": 85,
-    "error": 8,
+    "blocked": 83,
+    "error": 9,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 112,
+      "events": 118,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -62,13 +62,12 @@
       "id": "SRC-003",
       "name": "МТС Live — Москва",
       "url": "https://live.mts.ru/moscow",
-      "status": "found",
-      "pages": 4,
-      "events": 36,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "Перенаправление на другой домен или небезопасный URL"
     },
     {
       "id": "SRC-004",
@@ -87,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 57,
+      "events": 58,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -101,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 8,
+      "events": 7,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -264,7 +263,7 @@
       "url": "https://vakhtangov.ru/afisha/",
       "status": "found",
       "pages": 7,
-      "events": 1,
+      "events": 2,
       "methods": [
         "detail_dated_page"
       ],
@@ -559,7 +558,7 @@
       "url": "https://teatrdoc.ru/",
       "status": "found",
       "pages": 4,
-      "events": 1,
+      "events": 2,
       "methods": [
         "detail_dated_page"
       ],
@@ -623,7 +622,7 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 8,
       "methods": [
         "dated_listing"
       ],
@@ -635,7 +634,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 1,
+      "events": 2,
       "methods": [
         "dated_listing"
       ],
@@ -794,7 +793,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt запрещает этот адрес"
+      "error": "robots.txt ответил HTTP 502"
     },
     {
       "id": "SRC-071",
@@ -921,7 +920,7 @@
       "url": "https://moscow.butmanclub.ru/",
       "status": "found",
       "pages": 3,
-      "events": 37,
+      "events": 49,
       "methods": [
         "dated_listing"
       ],
@@ -1182,7 +1181,7 @@
       "name": "Пушкинский музей",
       "url": "https://www.pushkinmuseum.art/events/index.php?lang=ru",
       "status": "no_events",
-      "pages": 5,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -1286,10 +1285,12 @@
       "id": "SRC-117",
       "name": "Музей современного искусства Гараж",
       "url": "https://garagemca.org/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -1347,12 +1348,11 @@
       "id": "SRC-123",
       "name": "Музей музыки",
       "url": "https://music-museum.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-124",
@@ -1488,11 +1488,12 @@
       "id": "SRC-136",
       "name": "Галерея Ovcharenko",
       "url": "https://ovcharenko.art/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-137",
@@ -1775,12 +1776,11 @@
       "id": "SRC-164",
       "name": "Beat Film Festival",
       "url": "https://beatfilmfestival.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 3,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "B"
     },
     {
       "id": "SRC-165",
@@ -1834,7 +1834,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt запрещает этот адрес"
+      "error": "robots.txt недоступен: SSLError"
     },
     {
       "id": "SRC-170",
@@ -2076,10 +2076,12 @@
       "id": "SRC-193",
       "name": "Александринский театр",
       "url": "https://alexandrinsky.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "detail_dated_page"
+      ],
       "priority": "B"
     },
     {
@@ -2221,12 +2223,13 @@
       "id": "SRC-206",
       "name": "Центр Смена",
       "url": "https://s-m-e-n-a.org/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "C",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "status": "found",
+      "pages": 3,
+      "events": 3,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "C"
     },
     {
       "id": "SRC-207",
@@ -2277,7 +2280,7 @@
       "url": "https://uralopera.ru/",
       "status": "found",
       "pages": 2,
-      "events": 89,
+      "events": 91,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2345,7 +2348,7 @@
       "url": "https://novat.ru/",
       "status": "found",
       "pages": 2,
-      "events": 4,
+      "events": 5,
       "methods": [
         "dated_listing"
       ],
@@ -2485,7 +2488,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 46,
+      "events": 51,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2501,8 +2504,7 @@
       "pages": 3,
       "events": 8,
       "methods": [
-        "dated_listing",
-        "detail_dated_page"
+        "dated_listing"
       ],
       "priority": "B"
     },
@@ -2705,12 +2707,11 @@
       "id": "NEW-SRC-010",
       "name": "Государственный музей А. С. Пушкина",
       "url": "https://www.pushkinmuseum.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "priority": "A"
     },
     {
       "id": "NEW-SRC-011",
@@ -2910,11 +2911,12 @@
       "id": "NEW-SRC-030",
       "name": "АРХ Москва",
       "url": "https://archmoscow.ru/",
-      "status": "no_events",
-      "pages": 2,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "robots.txt запрещает доступ"
     },
     {
       "id": "NEW-SRC-031",
