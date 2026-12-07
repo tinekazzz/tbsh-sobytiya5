@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:23:10+03:00",
+  "updated_at": "2026-12-07T07:40:47+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -8,29 +8,29 @@
   "configured_collectors": 274,
   "sources_checked_today": 274,
   "sources_reached_today": 180,
-  "sources_with_events_today": 37,
-  "sources_no_dated_events_today": 143,
+  "sources_with_events_today": 39,
+  "sources_no_dated_events_today": 141,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 86,
-  "sources_failed_today": 8,
-  "events_extracted_today": 692,
-  "new_events_added_today": 12,
-  "events_with_people_today": 40,
-  "events_in_catalog": 1054,
-  "events_with_multiple_sources": 149,
-  "events_with_images": 1003,
-  "images_checked_today": 11,
-  "image_pages_requested_today": 11,
-  "image_detail_links_followed_today": 0,
+  "sources_blocked_today": 85,
+  "sources_failed_today": 9,
+  "events_extracted_today": 731,
+  "new_events_added_today": 49,
+  "events_with_people_today": 39,
+  "events_in_catalog": 1106,
+  "events_with_multiple_sources": 155,
+  "events_with_images": 1054,
+  "images_checked_today": 36,
+  "image_pages_requested_today": 37,
+  "image_detail_links_followed_today": 1,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 5,
+  "images_found_today": 40,
   "image_checks_blocked_today": 2,
   "source_status_counts": {
-    "found": 37,
-    "no_events": 143,
+    "found": 39,
+    "no_events": 141,
     "needs_javascript": 0,
-    "blocked": 86,
-    "error": 8,
+    "blocked": 85,
+    "error": 9,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 109,
+      "events": 103,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 59,
+      "events": 60,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 8,
+      "events": 11,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -231,12 +231,12 @@
       "id": "SRC-018",
       "name": "Большой театр",
       "url": "https://bolshoi.ru/",
-      "status": "blocked",
+      "status": "error",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='bolshoi.ru', port=443): Read timed out. (read timeout=10)"
     },
     {
       "id": "SRC-019",
@@ -610,11 +610,12 @@
       "id": "SRC-054",
       "name": "Московский международный Дом музыки",
       "url": "https://www.mmdm.ru/afisha/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-055",
@@ -622,9 +623,10 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 5,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "A"
     },
@@ -685,7 +687,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "error": "robots.txt запрещает доступ"
     },
     {
       "id": "SRC-061",
@@ -997,22 +999,22 @@
       "id": "SRC-089",
       "name": "TAU",
       "url": "https://tau.place/",
-      "status": "no_events",
-      "pages": 3,
-      "events": 0,
-      "methods": [],
-      "priority": "B"
-    },
-    {
-      "id": "SRC-090",
-      "name": "Свобода",
-      "url": "https://svobodamsk.ru/",
       "status": "blocked",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt ответил HTTP 502"
+      "error": "robots.txt недоступен: ConnectTimeout"
+    },
+    {
+      "id": "SRC-090",
+      "name": "Свобода",
+      "url": "https://svobodamsk.ru/",
+      "status": "no_events",
+      "pages": 2,
+      "events": 0,
+      "methods": [],
+      "priority": "B"
     },
     {
       "id": "SRC-091",
@@ -1040,10 +1042,12 @@
       "id": "SRC-093",
       "name": "Большой Московский цирк на Вернадского",
       "url": "https://bigcirk.moscow/events",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 29,
+      "methods": [
+        "detail_dated_page"
+      ],
       "priority": "B"
     },
     {
@@ -1869,12 +1873,11 @@
       "id": "SRC-172",
       "name": "Артгид",
       "url": "https://artguide.com/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 2,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "priority": "B"
     },
     {
       "id": "SRC-173",
@@ -2085,10 +2088,12 @@
       "id": "SRC-193",
       "name": "Александринский театр",
       "url": "https://alexandrinsky.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 3,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "B"
     },
     {
@@ -2218,13 +2223,12 @@
       "id": "SRC-205",
       "name": "Филармония имени Шостаковича",
       "url": "https://www.philharmonia.spb.ru/",
-      "status": "found",
-      "pages": 2,
-      "events": 1,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "B"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-206",
@@ -2232,7 +2236,7 @@
       "url": "https://s-m-e-n-a.org/",
       "status": "found",
       "pages": 3,
-      "events": 3,
+      "events": 4,
       "methods": [
         "dated_listing"
       ],
@@ -2275,10 +2279,12 @@
       "id": "SRC-210",
       "name": "Ельцин Центр",
       "url": "https://yeltsin.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "C"
     },
     {
@@ -2355,7 +2361,7 @@
       "url": "https://novat.ru/",
       "status": "found",
       "pages": 2,
-      "events": 5,
+      "events": 6,
       "methods": [
         "dated_listing"
       ],
@@ -2495,7 +2501,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 50,
+      "events": 56,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2508,7 +2514,7 @@
       "name": "Concert.ru",
       "url": "https://concert.ru/",
       "status": "found",
-      "pages": 3,
+      "pages": 2,
       "events": 7,
       "methods": [
         "dated_listing"
@@ -2836,12 +2842,11 @@
       "id": "NEW-SRC-022",
       "name": "Театр «Провинциальные танцы»",
       "url": "https://www.provincialdances.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 1,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "priority": "B"
     },
     {
       "id": "NEW-SRC-023",
