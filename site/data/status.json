@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:00:21+03:00",
+  "updated_at": "2026-12-12T07:53:24+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 192,
-  "sources_with_events_today": 43,
-  "sources_no_dated_events_today": 149,
+  "sources_reached_today": 191,
+  "sources_with_events_today": 47,
+  "sources_no_dated_events_today": 144,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 73,
-  "sources_failed_today": 9,
-  "events_extracted_today": 812,
-  "new_events_added_today": 27,
-  "events_with_people_today": 50,
-  "events_in_catalog": 1302,
-  "events_with_multiple_sources": 174,
-  "events_with_images": 1244,
-  "images_checked_today": 29,
-  "image_pages_requested_today": 32,
-  "image_detail_links_followed_today": 3,
+  "sources_blocked_today": 75,
+  "sources_failed_today": 8,
+  "events_extracted_today": 840,
+  "new_events_added_today": 49,
+  "events_with_people_today": 52,
+  "events_in_catalog": 1354,
+  "events_with_multiple_sources": 180,
+  "events_with_images": 1293,
+  "images_checked_today": 25,
+  "image_pages_requested_today": 25,
+  "image_detail_links_followed_today": 0,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 7,
-  "image_checks_blocked_today": 3,
+  "images_found_today": 17,
+  "image_checks_blocked_today": 2,
   "source_status_counts": {
-    "found": 43,
-    "no_events": 149,
+    "found": 47,
+    "no_events": 144,
     "needs_javascript": 0,
-    "blocked": 73,
-    "error": 9,
+    "blocked": 75,
+    "error": 8,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 115,
+      "events": 119,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 49,
+      "events": 52,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 13,
+      "events": 9,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -112,7 +112,7 @@
       "name": "Time Out Москва",
       "url": "https://www.timeout.ru/msk",
       "status": "no_events",
-      "pages": 3,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -429,10 +429,12 @@
       "id": "SRC-037",
       "name": "Студия театрального искусства",
       "url": "https://sti.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -459,10 +461,12 @@
       "id": "SRC-040",
       "name": "Электротеатр Станиславский",
       "url": "https://electrotheatre.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 4,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -512,10 +516,12 @@
       "id": "SRC-045",
       "name": "Центр драматургии и режиссуры",
       "url": "https://teatrcdr.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 2,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -620,10 +626,9 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 5,
+      "events": 4,
       "methods": [
-        "dated_listing",
-        "detail_dated_page"
+        "dated_listing"
       ],
       "priority": "A"
     },
@@ -633,7 +638,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 12,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -702,7 +707,7 @@
       "url": "https://stasnamintheatre.ru/",
       "status": "found",
       "pages": 4,
-      "events": 10,
+      "events": 11,
       "methods": [
         "dated_listing"
       ],
@@ -832,12 +837,11 @@
       "id": "SRC-074",
       "name": "Московский дворец молодежи МДМ",
       "url": "https://broadway-moscow.ru/mdm/",
-      "status": "error",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='broadway-moscow.ru', port=443): Read timed out. (read timeout=10)"
+      "priority": "A"
     },
     {
       "id": "SRC-075",
@@ -891,7 +895,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt недоступен: SSLError"
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-080",
@@ -1314,21 +1318,23 @@
       "id": "SRC-119",
       "name": "Центр Вознесенского",
       "url": "https://www.voznesenskycenter.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-120",
       "name": "Музей транспорта Москвы",
       "url": "https://mtmuseum.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-121",
@@ -1377,7 +1383,7 @@
       "name": "Политехнический музей",
       "url": "https://polymus.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -1676,16 +1682,18 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt вернул HTML вместо правил"
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-154",
       "name": "Фестиваль Современная музыка и медиа",
       "url": "https://www.electrotheatre.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 4,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "B"
     },
     {
@@ -1961,7 +1969,7 @@
       "name": "Российская газета Культура",
       "url": "https://rg.ru/tema/kultura/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2087,7 +2095,7 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 7,
+      "events": 9,
       "methods": [
         "dated_listing"
       ],
@@ -2098,7 +2106,7 @@
       "name": "БДТ имени Товстоногова",
       "url": "https://bdt.spb.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2153,7 +2161,7 @@
       "url": "https://www.erarta.com/",
       "status": "found",
       "pages": 3,
-      "events": 33,
+      "events": 34,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2165,7 +2173,7 @@
       "name": "Манеж Санкт-Петербурга",
       "url": "https://manege.spb.ru/",
       "status": "found",
-      "pages": 2,
+      "pages": 3,
       "events": 8,
       "methods": [
         "dated_listing"
@@ -2366,7 +2374,7 @@
       "url": "https://red-torch.ru/",
       "status": "found",
       "pages": 2,
-      "events": 91,
+      "events": 92,
       "methods": [
         "dated_listing"
       ],
@@ -2493,7 +2501,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 56,
+      "events": 58,
       "methods": [
         "dated_listing",
         "detail_dated_page",
