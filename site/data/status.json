@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:53:24+03:00",
+  "updated_at": "2026-12-13T08:23:57+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 191,
-  "sources_with_events_today": 47,
-  "sources_no_dated_events_today": 144,
+  "sources_reached_today": 186,
+  "sources_with_events_today": 46,
+  "sources_no_dated_events_today": 140,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 75,
-  "sources_failed_today": 8,
-  "events_extracted_today": 840,
-  "new_events_added_today": 49,
-  "events_with_people_today": 52,
-  "events_in_catalog": 1354,
-  "events_with_multiple_sources": 180,
-  "events_with_images": 1293,
-  "images_checked_today": 25,
-  "image_pages_requested_today": 25,
-  "image_detail_links_followed_today": 0,
+  "sources_blocked_today": 74,
+  "sources_failed_today": 14,
+  "events_extracted_today": 842,
+  "new_events_added_today": 28,
+  "events_with_people_today": 51,
+  "events_in_catalog": 1385,
+  "events_with_multiple_sources": 189,
+  "events_with_images": 1324,
+  "images_checked_today": 37,
+  "image_pages_requested_today": 38,
+  "image_detail_links_followed_today": 1,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 17,
-  "image_checks_blocked_today": 2,
+  "images_found_today": 14,
+  "image_checks_blocked_today": 0,
   "source_status_counts": {
-    "found": 47,
-    "no_events": 144,
+    "found": 46,
+    "no_events": 140,
     "needs_javascript": 0,
-    "blocked": 75,
-    "error": 8,
+    "blocked": 74,
+    "error": 14,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 119,
+      "events": 126,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 52,
+      "events": 51,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 9,
+      "events": 10,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -263,7 +263,7 @@
       "url": "https://vakhtangov.ru/afisha/",
       "status": "found",
       "pages": 7,
-      "events": 3,
+      "events": 4,
       "methods": [
         "detail_dated_page"
       ],
@@ -366,7 +366,7 @@
       "name": "РАМТ",
       "url": "https://ramt.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -375,11 +375,12 @@
       "id": "SRC-032",
       "name": "Малый театр",
       "url": "https://www.maly.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.maly.ru', port=443): Read timed out. (read timeout=10)"
     },
     {
       "id": "SRC-033",
@@ -463,7 +464,7 @@
       "url": "https://electrotheatre.ru/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 5,
       "methods": [
         "dated_listing"
       ],
@@ -614,11 +615,12 @@
       "id": "SRC-054",
       "name": "Московский международный Дом музыки",
       "url": "https://www.mmdm.ru/afisha/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.mmdm.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-055",
@@ -696,7 +698,7 @@
       "name": "Московский театр мюзикла",
       "url": "https://teamuz.ru/",
       "status": "no_events",
-      "pages": 4,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -827,11 +829,12 @@
       "id": "SRC-073",
       "name": "Зеленый театр ВДНХ",
       "url": "https://vdnh.ru/",
-      "status": "no_events",
-      "pages": 3,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='vdnh.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-074",
@@ -895,7 +898,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "error": "robots.txt недоступен: SSLError"
     },
     {
       "id": "SRC-080",
@@ -937,7 +940,7 @@
       "name": "Джаз-клуб Эссе",
       "url": "https://jazzesse.ru/",
       "status": "found",
-      "pages": 3,
+      "pages": 2,
       "events": 2,
       "methods": [
         "dated_listing"
@@ -999,10 +1002,12 @@
       "id": "SRC-089",
       "name": "TAU",
       "url": "https://tau.place/",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "jsonld"
+      ],
       "priority": "B"
     },
     {
@@ -1146,11 +1151,12 @@
       "id": "SRC-103",
       "name": "Театр мюзикла — программа",
       "url": "https://teamuz.ru/events",
-      "status": "no_events",
-      "pages": 3,
+      "status": "error",
+      "pages": 1,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "ConnectionError: HTTPSConnectionPool(host='teamuz.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-104",
@@ -1172,7 +1178,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt ответил HTTP 301"
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "SRC-106",
@@ -1297,7 +1303,7 @@
       "url": "https://garagemca.org/",
       "status": "found",
       "pages": 4,
-      "events": 3,
+      "events": 4,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -1318,23 +1324,21 @@
       "id": "SRC-119",
       "name": "Центр Вознесенского",
       "url": "https://www.voznesenskycenter.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-120",
       "name": "Музей транспорта Москвы",
       "url": "https://mtmuseum.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-121",
@@ -1392,13 +1396,12 @@
       "id": "SRC-126",
       "name": "Дарвиновский музей",
       "url": "https://www.darwinmuseum.ru/",
-      "status": "found",
-      "pages": 4,
-      "events": 15,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.darwinmuseum.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-127",
@@ -1690,7 +1693,7 @@
       "url": "https://www.electrotheatre.ru/",
       "status": "found",
       "pages": 3,
-      "events": 4,
+      "events": 5,
       "methods": [
         "dated_listing"
       ],
@@ -1999,7 +2002,7 @@
       "name": "Музыкальная жизнь",
       "url": "https://muzlifemagazine.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2028,11 +2031,12 @@
       "id": "SRC-187",
       "name": "SRSLY",
       "url": "https://srsly.ru/",
-      "status": "no_events",
-      "pages": 3,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "ConnectionError: HTTPSConnectionPool(host='srsly.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-188",
@@ -2095,9 +2099,10 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 9,
+      "events": 12,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -2305,13 +2310,12 @@
       "id": "SRC-212",
       "name": "Коляда-Театр",
       "url": "https://kolyada-theatre.ru/",
-      "status": "found",
-      "pages": 2,
-      "events": 1,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "C"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "C",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-213",
@@ -2350,8 +2354,9 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 1,
+      "events": 3,
       "methods": [
+        "dated_listing",
         "detail_dated_page"
       ],
       "priority": "C"
@@ -2374,7 +2379,7 @@
       "url": "https://red-torch.ru/",
       "status": "found",
       "pages": 2,
-      "events": 92,
+      "events": 91,
       "methods": [
         "dated_listing"
       ],
@@ -2501,7 +2506,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 58,
+      "events": 59,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2515,7 +2520,7 @@
       "url": "https://concert.ru/",
       "status": "found",
       "pages": 3,
-      "events": 7,
+      "events": 8,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2664,7 +2669,7 @@
       "name": "Театр «У Никитских ворот»",
       "url": "https://www.teatrunikitskihvorot.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "B"
