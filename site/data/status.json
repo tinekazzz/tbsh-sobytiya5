@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:02:23+03:00",
+  "updated_at": "2026-12-16T07:01:03+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 181,
-  "sources_with_events_today": 47,
-  "sources_no_dated_events_today": 134,
+  "sources_reached_today": 183,
+  "sources_with_events_today": 48,
+  "sources_no_dated_events_today": 135,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 84,
-  "sources_failed_today": 9,
-  "events_extracted_today": 890,
-  "new_events_added_today": 62,
-  "events_with_people_today": 52,
-  "events_in_catalog": 1478,
-  "events_with_multiple_sources": 201,
-  "events_with_images": 1413,
-  "images_checked_today": 28,
-  "image_pages_requested_today": 28,
-  "image_detail_links_followed_today": 0,
+  "sources_blocked_today": 83,
+  "sources_failed_today": 8,
+  "events_extracted_today": 927,
+  "new_events_added_today": 58,
+  "events_with_people_today": 57,
+  "events_in_catalog": 1540,
+  "events_with_multiple_sources": 204,
+  "events_with_images": 1474,
+  "images_checked_today": 46,
+  "image_pages_requested_today": 47,
+  "image_detail_links_followed_today": 1,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 17,
-  "image_checks_blocked_today": 2,
+  "images_found_today": 19,
+  "image_checks_blocked_today": 0,
   "source_status_counts": {
-    "found": 47,
-    "no_events": 134,
+    "found": 48,
+    "no_events": 135,
     "needs_javascript": 0,
-    "blocked": 84,
-    "error": 9,
+    "blocked": 83,
+    "error": 8,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 135,
+      "events": 136,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 8,
+      "events": 9,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -111,12 +111,11 @@
       "id": "SRC-007",
       "name": "Time Out Москва",
       "url": "https://www.timeout.ru/msk",
-      "status": "error",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 5,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.timeout.ru', port=443): Read timed out. (read timeout=10)"
+      "priority": "A"
     },
     {
       "id": "SRC-008",
@@ -148,7 +147,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt недоступен: ConnectionError"
+      "error": "robots.txt запрещает этот адрес"
     },
     {
       "id": "SRC-011",
@@ -224,7 +223,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "error": "robots.txt запрещает этот адрес"
     },
     {
       "id": "SRC-018",
@@ -619,12 +618,13 @@
       "id": "SRC-054",
       "name": "Московский международный Дом музыки",
       "url": "https://www.mmdm.ru/afisha/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "status": "found",
+      "pages": 4,
+      "events": 2,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "A"
     },
     {
       "id": "SRC-055",
@@ -632,10 +632,9 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 5,
+      "events": 4,
       "methods": [
-        "dated_listing",
-        "detail_dated_page"
+        "dated_listing"
       ],
       "priority": "A"
     },
@@ -659,7 +658,7 @@
       "url": "https://stanmus.ru/",
       "status": "found",
       "pages": 4,
-      "events": 46,
+      "events": 72,
       "methods": [
         "dated_listing"
       ],
@@ -1306,7 +1305,7 @@
       "url": "https://garagemca.org/",
       "status": "found",
       "pages": 4,
-      "events": 3,
+      "events": 2,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -1383,7 +1382,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt запрещает доступ"
+      "error": "robots.txt запрещает этот адрес"
     },
     {
       "id": "SRC-125",
@@ -1508,24 +1507,22 @@
       "id": "SRC-136",
       "name": "Галерея Ovcharenko",
       "url": "https://ovcharenko.art/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-137",
       "name": "Галерея pop/off/art",
       "url": "https://popoffart.com/",
-      "status": "found",
-      "pages": 3,
-      "events": 1,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-138",
@@ -1978,7 +1975,7 @@
       "name": "Российская газета Культура",
       "url": "https://rg.ru/tema/kultura/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2052,7 +2049,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt вернул HTML вместо правил"
+      "error": "robots.txt запрещает доступ"
     },
     {
       "id": "SRC-189",
@@ -2104,7 +2101,7 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 15,
+      "events": 17,
       "methods": [
         "dated_listing"
       ],
@@ -2183,7 +2180,7 @@
       "name": "Манеж Санкт-Петербурга",
       "url": "https://manege.spb.ru/",
       "status": "found",
-      "pages": 3,
+      "pages": 2,
       "events": 8,
       "methods": [
         "dated_listing"
@@ -2293,10 +2290,12 @@
       "id": "SRC-210",
       "name": "Ельцин Центр",
       "url": "https://yeltsin.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "C"
     },
     {
@@ -2361,7 +2360,7 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 3,
+      "events": 4,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2514,7 +2513,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 59,
+      "events": 61,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2528,7 +2527,7 @@
       "url": "https://concert.ru/",
       "status": "found",
       "pages": 3,
-      "events": 9,
+      "events": 13,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2654,11 +2653,12 @@
       "id": "NEW-SRC-002",
       "name": "Московский театр Эстрады",
       "url": "https://teatr-estrada.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "NEW-SRC-003",
@@ -2942,12 +2942,11 @@
       "id": "NEW-SRC-030",
       "name": "АРХ Москва",
       "url": "https://archmoscow.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 2,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "robots.txt запрещает доступ"
+      "priority": "B"
     },
     {
       "id": "NEW-SRC-031",
