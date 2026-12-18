@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:59:34+03:00",
+  "updated_at": "2026-12-18T07:06:24+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,29 +7,29 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 185,
-  "sources_with_events_today": 52,
-  "sources_no_dated_events_today": 133,
+  "sources_reached_today": 184,
+  "sources_with_events_today": 53,
+  "sources_no_dated_events_today": 131,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 80,
+  "sources_blocked_today": 81,
   "sources_failed_today": 9,
-  "events_extracted_today": 916,
-  "new_events_added_today": 38,
-  "events_with_people_today": 58,
-  "events_in_catalog": 1582,
-  "events_with_multiple_sources": 207,
-  "events_with_images": 1511,
-  "images_checked_today": 44,
-  "image_pages_requested_today": 46,
-  "image_detail_links_followed_today": 2,
+  "events_extracted_today": 942,
+  "new_events_added_today": 50,
+  "events_with_people_today": 62,
+  "events_in_catalog": 1636,
+  "events_with_multiple_sources": 212,
+  "events_with_images": 1563,
+  "images_checked_today": 34,
+  "image_pages_requested_today": 34,
+  "image_detail_links_followed_today": 0,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 14,
-  "image_checks_blocked_today": 3,
+  "images_found_today": 21,
+  "image_checks_blocked_today": 2,
   "source_status_counts": {
-    "found": 52,
-    "no_events": 133,
+    "found": 53,
+    "no_events": 131,
     "needs_javascript": 0,
-    "blocked": 80,
+    "blocked": 81,
     "error": 9,
     "invalid_url": 0,
     "unsupported": 0
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 138,
+      "events": 136,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 58,
+      "events": 60,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 9,
+      "events": 12,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -112,7 +112,7 @@
       "name": "Time Out Москва",
       "url": "https://www.timeout.ru/msk",
       "status": "no_events",
-      "pages": 4,
+      "pages": 3,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -263,7 +263,7 @@
       "url": "https://vakhtangov.ru/afisha/",
       "status": "found",
       "pages": 7,
-      "events": 3,
+      "events": 4,
       "methods": [
         "detail_dated_page"
       ],
@@ -378,7 +378,7 @@
       "url": "https://www.maly.ru/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 3,
       "methods": [
         "dated_listing"
       ],
@@ -488,10 +488,12 @@
       "id": "SRC-042",
       "name": "Театр Et Cetera",
       "url": "https://et-cetera.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -622,7 +624,7 @@
       "url": "https://www.mmdm.ru/afisha/",
       "status": "found",
       "pages": 4,
-      "events": 2,
+      "events": 3,
       "methods": [
         "dated_listing"
       ],
@@ -634,7 +636,7 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 4,
+      "events": 7,
       "methods": [
         "dated_listing"
       ],
@@ -660,7 +662,7 @@
       "url": "https://stanmus.ru/",
       "status": "found",
       "pages": 4,
-      "events": 68,
+      "events": 70,
       "methods": [
         "dated_listing"
       ],
@@ -936,9 +938,10 @@
       "url": "https://moscow.butmanclub.ru/",
       "status": "found",
       "pages": 3,
-      "events": 78,
+      "events": 79,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -1099,10 +1102,12 @@
       "id": "SRC-097",
       "name": "Театр кукол Образцова",
       "url": "https://puppet.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 3,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "B"
     },
     {
@@ -1244,7 +1249,7 @@
       "url": "https://mamm.art/",
       "status": "found",
       "pages": 7,
-      "events": 10,
+      "events": 9,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -1310,9 +1315,10 @@
       "url": "https://garagemca.org/",
       "status": "found",
       "pages": 4,
-      "events": 1,
+      "events": 3,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "A"
     },
@@ -2055,7 +2061,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt запрещает доступ"
+      "error": "robots.txt вернул HTML вместо правил"
     },
     {
       "id": "SRC-189",
@@ -2072,14 +2078,12 @@
       "id": "SRC-190",
       "name": "Культура Петербурга",
       "url": "https://spbcult.ru/",
-      "status": "found",
-      "pages": 3,
-      "events": 2,
-      "methods": [
-        "dated_listing",
-        "detail_dated_page"
-      ],
-      "priority": "B"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "B",
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-191",
@@ -2108,7 +2112,7 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 17,
+      "events": 20,
       "methods": [
         "dated_listing"
       ],
@@ -2187,7 +2191,7 @@
       "name": "Манеж Санкт-Петербурга",
       "url": "https://manege.spb.ru/",
       "status": "found",
-      "pages": 2,
+      "pages": 3,
       "events": 9,
       "methods": [
         "dated_listing"
@@ -2311,7 +2315,7 @@
       "url": "https://uralopera.ru/",
       "status": "found",
       "pages": 2,
-      "events": 91,
+      "events": 100,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2369,8 +2373,7 @@
       "pages": 2,
       "events": 5,
       "methods": [
-        "dated_listing",
-        "detail_dated_page"
+        "dated_listing"
       ],
       "priority": "C"
     },
@@ -2521,7 +2524,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 61,
+      "events": 64,
       "methods": [
         "dated_listing",
         "detail_dated_page",
