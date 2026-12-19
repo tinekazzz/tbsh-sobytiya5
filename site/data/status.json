@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:06:24+03:00",
+  "updated_at": "2026-12-19T12:26:19+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,29 +7,29 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 184,
-  "sources_with_events_today": 53,
-  "sources_no_dated_events_today": 131,
+  "sources_reached_today": 188,
+  "sources_with_events_today": 58,
+  "sources_no_dated_events_today": 130,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 81,
+  "sources_blocked_today": 77,
   "sources_failed_today": 9,
-  "events_extracted_today": 942,
-  "new_events_added_today": 50,
-  "events_with_people_today": 62,
-  "events_in_catalog": 1636,
-  "events_with_multiple_sources": 212,
-  "events_with_images": 1563,
-  "images_checked_today": 34,
-  "image_pages_requested_today": 34,
-  "image_detail_links_followed_today": 0,
+  "events_extracted_today": 963,
+  "new_events_added_today": 41,
+  "events_with_people_today": 63,
+  "events_in_catalog": 1681,
+  "events_with_multiple_sources": 227,
+  "events_with_images": 1604,
+  "images_checked_today": 43,
+  "image_pages_requested_today": 44,
+  "image_detail_links_followed_today": 1,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 21,
-  "image_checks_blocked_today": 2,
+  "images_found_today": 13,
+  "image_checks_blocked_today": 0,
   "source_status_counts": {
-    "found": 53,
-    "no_events": 131,
+    "found": 58,
+    "no_events": 130,
     "needs_javascript": 0,
-    "blocked": 81,
+    "blocked": 77,
     "error": 9,
     "invalid_url": 0,
     "unsupported": 0
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 136,
+      "events": 138,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 60,
+      "events": 79,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -100,7 +100,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 12,
+      "events": 9,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -111,10 +111,12 @@
       "id": "SRC-007",
       "name": "Time Out Москва",
       "url": "https://www.timeout.ru/msk",
-      "status": "no_events",
-      "pages": 3,
-      "events": 0,
-      "methods": [],
+      "status": "found",
+      "pages": 4,
+      "events": 1,
+      "methods": [
+        "detail_dated_page"
+      ],
       "priority": "A"
     },
     {
@@ -177,7 +179,7 @@
       "url": "https://www.mos.theater/",
       "status": "found",
       "pages": 1,
-      "events": 6,
+      "events": 5,
       "methods": [
         "dated_listing"
       ],
@@ -273,23 +275,21 @@
       "id": "SRC-022",
       "name": "Театр на Бронной",
       "url": "https://mbronnaya.ru/events",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 2,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectionError"
+      "priority": "A"
     },
     {
       "id": "SRC-023",
       "name": "Театр им. Пушкина",
       "url": "https://teatrpushkin.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-024",
@@ -378,7 +378,7 @@
       "url": "https://www.maly.ru/",
       "status": "found",
       "pages": 4,
-      "events": 3,
+      "events": 2,
       "methods": [
         "dated_listing"
       ],
@@ -568,7 +568,7 @@
       "url": "https://teatrdoc.ru/",
       "status": "found",
       "pages": 4,
-      "events": 1,
+      "events": 2,
       "methods": [
         "detail_dated_page"
       ],
@@ -624,7 +624,7 @@
       "url": "https://www.mmdm.ru/afisha/",
       "status": "found",
       "pages": 4,
-      "events": 3,
+      "events": 2,
       "methods": [
         "dated_listing"
       ],
@@ -636,9 +636,10 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 7,
+      "events": 5,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "A"
     },
@@ -648,7 +649,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 14,
+      "events": 15,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -961,10 +962,12 @@
       "id": "SRC-084",
       "name": "Roofevents / концерты на крышах",
       "url": "https://roofevents.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 1,
-      "events": 0,
-      "methods": [],
+      "events": 6,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "B"
     },
     {
@@ -1643,12 +1646,11 @@
       "id": "SRC-148",
       "name": "Усадьба Jazz",
       "url": "https://usadba-jazz.ru/",
-      "status": "error",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 3,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='usadba-jazz.ru', port=443): Read timed out. (read timeout=10)"
+      "priority": "B"
     },
     {
       "id": "SRC-149",
@@ -2078,12 +2080,14 @@
       "id": "SRC-190",
       "name": "Культура Петербурга",
       "url": "https://spbcult.ru/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ReadTimeout"
+      "status": "found",
+      "pages": 3,
+      "events": 2,
+      "methods": [
+        "dated_listing",
+        "detail_dated_page"
+      ],
+      "priority": "B"
     },
     {
       "id": "SRC-191",
@@ -2112,9 +2116,10 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 20,
+      "events": 22,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -2202,11 +2207,12 @@
       "id": "SRC-201",
       "name": "Севкабель Порт",
       "url": "https://sevkabelport.ru/",
-      "status": "no_events",
-      "pages": 1,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "Перенаправление на другой домен или небезопасный URL"
     },
     {
       "id": "SRC-202",
@@ -2245,12 +2251,13 @@
       "id": "SRC-205",
       "name": "Филармония имени Шостаковича",
       "url": "https://www.philharmonia.spb.ru/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "status": "found",
+      "pages": 2,
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "B"
     },
     {
       "id": "SRC-206",
@@ -2371,7 +2378,7 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 5,
+      "events": 6,
       "methods": [
         "dated_listing"
       ],
@@ -2524,7 +2531,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 64,
+      "events": 56,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2537,8 +2544,8 @@
       "name": "Concert.ru",
       "url": "https://concert.ru/",
       "status": "found",
-      "pages": 3,
-      "events": 10,
+      "pages": 2,
+      "events": 9,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2549,10 +2556,12 @@
       "id": "SRC-232",
       "name": "Intickets",
       "url": "https://intickets.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "detail_dated_page"
+      ],
       "priority": "B"
     },
     {
@@ -2634,8 +2643,9 @@
       "url": "https://azart.moscow/",
       "status": "found",
       "pages": 4,
-      "events": 1,
+      "events": 2,
       "methods": [
+        "dated_listing",
         "detail_dated_page"
       ],
       "priority": "A"
