@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:29:55+03:00",
+  "updated_at": "2026-12-23T13:27:24+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -7,30 +7,30 @@
   "tracked_people": 450,
   "configured_collectors": 274,
   "sources_checked_today": 274,
-  "sources_reached_today": 190,
-  "sources_with_events_today": 57,
-  "sources_no_dated_events_today": 133,
+  "sources_reached_today": 183,
+  "sources_with_events_today": 54,
+  "sources_no_dated_events_today": 129,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 73,
-  "sources_failed_today": 11,
-  "events_extracted_today": 1025,
-  "new_events_added_today": 48,
-  "events_with_people_today": 65,
-  "events_in_catalog": 1835,
-  "events_with_multiple_sources": 264,
-  "events_with_images": 1751,
-  "images_checked_today": 53,
-  "image_pages_requested_today": 54,
-  "image_detail_links_followed_today": 1,
+  "sources_blocked_today": 76,
+  "sources_failed_today": 15,
+  "events_extracted_today": 1000,
+  "new_events_added_today": 47,
+  "events_with_people_today": 63,
+  "events_in_catalog": 1885,
+  "events_with_multiple_sources": 274,
+  "events_with_images": 1800,
+  "images_checked_today": 60,
+  "image_pages_requested_today": 62,
+  "image_detail_links_followed_today": 2,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 19,
-  "image_checks_blocked_today": 5,
+  "images_found_today": 28,
+  "image_checks_blocked_today": 3,
   "source_status_counts": {
-    "found": 57,
-    "no_events": 133,
+    "found": 54,
+    "no_events": 129,
     "needs_javascript": 0,
-    "blocked": 73,
-    "error": 11,
+    "blocked": 76,
+    "error": 15,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 149,
+      "events": 146,
       "methods": [
         "detail_dated_page",
         "jsonld"
@@ -86,7 +86,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 84,
+      "events": 72,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -112,7 +112,7 @@
       "name": "Time Out Москва",
       "url": "https://www.timeout.ru/msk",
       "status": "found",
-      "pages": 5,
+      "pages": 4,
       "events": 1,
       "methods": [
         "detail_dated_page"
@@ -179,7 +179,7 @@
       "url": "https://www.mos.theater/",
       "status": "found",
       "pages": 1,
-      "events": 6,
+      "events": 5,
       "methods": [
         "dated_listing"
       ],
@@ -194,7 +194,7 @@
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "robots.txt запрещает этот адрес"
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-015",
@@ -231,12 +231,12 @@
       "id": "SRC-018",
       "name": "Большой театр",
       "url": "https://bolshoi.ru/",
-      "status": "error",
+      "status": "blocked",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='bolshoi.ru', port=443): Read timed out. (read timeout=10)"
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-019",
@@ -375,13 +375,12 @@
       "id": "SRC-032",
       "name": "Малый театр",
       "url": "https://www.maly.ru/",
-      "status": "found",
-      "pages": 4,
-      "events": 2,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.maly.ru', port=443): Read timed out. (read timeout=10)"
     },
     {
       "id": "SRC-033",
@@ -611,7 +610,7 @@
       "name": "Зарядье — афиша",
       "url": "https://zaryadyehall.ru/events/",
       "status": "no_events",
-      "pages": 6,
+      "pages": 7,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -620,13 +619,12 @@
       "id": "SRC-054",
       "name": "Московский международный Дом музыки",
       "url": "https://www.mmdm.ru/afisha/",
-      "status": "found",
-      "pages": 4,
-      "events": 11,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.mmdm.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-055",
@@ -647,7 +645,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 21,
+      "events": 22,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -714,12 +712,13 @@
       "id": "SRC-062",
       "name": "Театр музыки и драмы Стаса Намина",
       "url": "https://stasnamintheatre.ru/",
-      "status": "error",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "A",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='stasnamintheatre.ru', port=443): Read timed out. (read timeout=10)"
+      "status": "found",
+      "pages": 1,
+      "events": 11,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "A"
     },
     {
       "id": "SRC-063",
@@ -793,7 +792,7 @@
       "url": "https://vtb-arena.com/",
       "status": "found",
       "pages": 4,
-      "events": 73,
+      "events": 76,
       "methods": [
         "dated_listing",
         "microdata"
@@ -837,13 +836,12 @@
       "id": "SRC-073",
       "name": "Зеленый театр ВДНХ",
       "url": "https://vdnh.ru/",
-      "status": "found",
-      "pages": 3,
-      "events": 1,
-      "methods": [
-        "detail_dated_page"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='vdnh.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-074",
@@ -950,7 +948,7 @@
       "name": "Джаз-клуб Эссе",
       "url": "https://jazzesse.ru/",
       "status": "found",
-      "pages": 3,
+      "pages": 2,
       "events": 2,
       "methods": [
         "dated_listing"
@@ -963,7 +961,7 @@
       "url": "https://roofevents.ru/",
       "status": "found",
       "pages": 1,
-      "events": 2,
+      "events": 3,
       "methods": [
         "dated_listing"
       ],
@@ -1014,13 +1012,12 @@
       "id": "SRC-089",
       "name": "TAU",
       "url": "https://tau.place/",
-      "status": "found",
-      "pages": 3,
-      "events": 3,
-      "methods": [
-        "jsonld"
-      ],
-      "priority": "B"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "SRC-090",
@@ -1379,12 +1376,11 @@
       "id": "SRC-123",
       "name": "Музей музыки",
       "url": "https://music-museum.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 3,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "priority": "A"
     },
     {
       "id": "SRC-124",
@@ -1411,13 +1407,12 @@
       "id": "SRC-126",
       "name": "Дарвиновский музей",
       "url": "https://www.darwinmuseum.ru/",
-      "status": "found",
-      "pages": 4,
-      "events": 17,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "error",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.darwinmuseum.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-127",
@@ -1436,10 +1431,12 @@
       "id": "SRC-128",
       "name": "Усадьба Архангельское",
       "url": "https://arhangelskoe.su/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -1467,11 +1464,12 @@
       "id": "SRC-131",
       "name": "Артплей",
       "url": "https://www.artplay.ru/",
-      "status": "no_events",
-      "pages": 4,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "ConnectionError: HTTPSConnectionPool(host='artplay.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-132",
@@ -1499,12 +1497,11 @@
       "id": "SRC-134",
       "name": "Московский музей дизайна",
       "url": "https://moscowdesignmuseum.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 4,
       "events": 0,
       "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: SSLError"
+      "priority": "A"
     },
     {
       "id": "SRC-135",
@@ -1647,7 +1644,7 @@
       "name": "Усадьба Jazz",
       "url": "https://usadba-jazz.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 1,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -1810,12 +1807,12 @@
       "id": "SRC-164",
       "name": "Beat Film Festival",
       "url": "https://beatfilmfestival.ru/",
-      "status": "blocked",
-      "pages": 0,
+      "status": "error",
+      "pages": 1,
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "error": "ConnectionError: HTTPSConnectionPool(host='beatfilmfestival.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-165",
@@ -1989,7 +1986,7 @@
       "name": "Российская газета Культура",
       "url": "https://rg.ru/tema/kultura/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 4,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2019,7 +2016,7 @@
       "name": "Музыкальная жизнь",
       "url": "https://muzlifemagazine.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "B"
@@ -2028,11 +2025,12 @@
       "id": "SRC-185",
       "name": "Jazzist",
       "url": "https://jazzist.ru/",
-      "status": "no_events",
-      "pages": 2,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "SRC-186",
@@ -2048,11 +2046,12 @@
       "id": "SRC-187",
       "name": "SRSLY",
       "url": "https://srsly.ru/",
-      "status": "no_events",
-      "pages": 3,
+      "status": "error",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "B"
+      "priority": "B",
+      "error": "ConnectionError: HTTPSConnectionPool(host='srsly.ru', port=443): Read timed out."
     },
     {
       "id": "SRC-188",
@@ -2115,7 +2114,7 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 31,
+      "events": 34,
       "methods": [
         "dated_listing"
       ],
@@ -2204,12 +2203,11 @@
       "id": "SRC-201",
       "name": "Севкабель Порт",
       "url": "https://sevkabelport.ru/",
-      "status": "error",
-      "pages": 0,
+      "status": "no_events",
+      "pages": 1,
       "events": 0,
       "methods": [],
-      "priority": "B",
-      "error": "Перенаправление на другой домен или небезопасный URL"
+      "priority": "B"
     },
     {
       "id": "SRC-202",
@@ -2329,13 +2327,12 @@
       "id": "SRC-212",
       "name": "Коляда-Театр",
       "url": "https://kolyada-theatre.ru/",
-      "status": "found",
-      "pages": 2,
-      "events": 1,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "C"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "C",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-213",
@@ -2374,7 +2371,7 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 10,
+      "events": 11,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2387,7 +2384,7 @@
       "url": "https://novat.ru/",
       "status": "found",
       "pages": 2,
-      "events": 8,
+      "events": 12,
       "methods": [
         "dated_listing"
       ],
@@ -2463,7 +2460,7 @@
       "name": "Калининградская филармония",
       "url": "https://filarmonia39.ru/",
       "status": "no_events",
-      "pages": 2,
+      "pages": 1,
       "events": 0,
       "methods": [],
       "priority": "C"
@@ -2515,11 +2512,12 @@
       "id": "SRC-229",
       "name": "Шереметевский дворец / Музей музыки",
       "url": "https://theatremuseum.ru/",
-      "status": "no_events",
-      "pages": 2,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "C"
+      "priority": "C",
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "SRC-230",
@@ -2527,7 +2525,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 69,
+      "events": 65,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2541,7 +2539,7 @@
       "url": "https://concert.ru/",
       "status": "found",
       "pages": 2,
-      "events": 10,
+      "events": 12,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2740,10 +2738,12 @@
       "id": "NEW-SRC-009",
       "name": "Музей Михаила Булгакова",
       "url": "https://bulgakovmuseum.ru/calendar/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 2,
+      "methods": [
+        "detail_jsonld"
+      ],
       "priority": "A"
     },
     {
@@ -2864,7 +2864,7 @@
       "url": "https://www.belcantofund.com/affiche/",
       "status": "found",
       "pages": 3,
-      "events": 6,
+      "events": 7,
       "methods": [
         "microdata"
       ],
@@ -2952,7 +2952,7 @@
       "events": 0,
       "methods": [],
       "priority": "B",
-      "error": "robots.txt запрещает этот адрес"
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "NEW-SRC-030",
@@ -2979,11 +2979,12 @@
       "id": "NEW-SRC-032",
       "name": "Журнал «Сцена»",
       "url": "https://the-stage.ru/",
-      "status": "no_events",
-      "pages": 1,
+      "status": "blocked",
+      "pages": 0,
       "events": 0,
       "methods": [],
-      "priority": "A"
+      "priority": "A",
+      "error": "robots.txt недоступен: ConnectionError"
     },
     {
       "id": "NEW-SRC-033",
