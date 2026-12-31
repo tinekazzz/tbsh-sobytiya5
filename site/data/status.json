@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:56:33+03:00",
+  "updated_at": "2026-12-31T14:16:27+03:00",
   "mode": "daily_collection",
   "collection_strategy": "registry_full_sweep",
   "daily_schedule": "06:20 Europe/Moscow (GitHub Actions, возможна задержка)",
@@ -8,29 +8,29 @@
   "configured_collectors": 274,
   "sources_checked_today": 274,
   "sources_reached_today": 183,
-  "sources_with_events_today": 68,
-  "sources_no_dated_events_today": 115,
+  "sources_with_events_today": 70,
+  "sources_no_dated_events_today": 113,
   "sources_needing_javascript_today": 0,
-  "sources_blocked_today": 82,
-  "sources_failed_today": 9,
-  "events_extracted_today": 1428,
-  "new_events_added_today": 94,
-  "events_with_people_today": 72,
-  "events_in_catalog": 2387,
-  "events_with_multiple_sources": 356,
-  "events_with_images": 2266,
+  "sources_blocked_today": 83,
+  "sources_failed_today": 8,
+  "events_extracted_today": 1406,
+  "new_events_added_today": 76,
+  "events_with_people_today": 75,
+  "events_in_catalog": 2465,
+  "events_with_multiple_sources": 364,
+  "events_with_images": 2334,
   "images_checked_today": 60,
   "image_pages_requested_today": 60,
   "image_detail_links_followed_today": 0,
   "poster_overrides_applied_today": 0,
-  "images_found_today": 18,
-  "image_checks_blocked_today": 24,
+  "images_found_today": 22,
+  "image_checks_blocked_today": 1,
   "source_status_counts": {
-    "found": 68,
-    "no_events": 115,
+    "found": 70,
+    "no_events": 113,
     "needs_javascript": 0,
-    "blocked": 82,
-    "error": 9,
+    "blocked": 83,
+    "error": 8,
     "invalid_url": 0,
     "unsupported": 0
   },
@@ -51,7 +51,7 @@
       "url": "https://www.afisha.ru/msk/",
       "status": "found",
       "pages": 4,
-      "events": 167,
+      "events": 165,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -87,7 +87,7 @@
       "url": "https://msk.kassir.ru/",
       "status": "found",
       "pages": 4,
-      "events": 65,
+      "events": 72,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -101,7 +101,7 @@
       "url": "https://kudago.com/msk/",
       "status": "found",
       "pages": 5,
-      "events": 18,
+      "events": 21,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -230,12 +230,12 @@
       "id": "SRC-018",
       "name": "Большой театр",
       "url": "https://bolshoi.ru/",
-      "status": "error",
+      "status": "blocked",
       "pages": 0,
       "events": 0,
       "methods": [],
       "priority": "A",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='bolshoi.ru', port=443): Read timed out. (read timeout=10)"
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-019",
@@ -330,7 +330,7 @@
       "url": "https://ermolova.ru/",
       "status": "found",
       "pages": 4,
-      "events": 5,
+      "events": 7,
       "methods": [
         "dated_listing"
       ],
@@ -383,10 +383,12 @@
       "id": "SRC-032",
       "name": "Малый театр",
       "url": "https://www.maly.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 4,
-      "events": 0,
-      "methods": [],
+      "events": 7,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "A"
     },
     {
@@ -628,13 +630,12 @@
       "id": "SRC-054",
       "name": "Московский международный Дом музыки",
       "url": "https://www.mmdm.ru/afisha/",
-      "status": "found",
-      "pages": 4,
-      "events": 59,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "A"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "A",
+      "error": "robots.txt недоступен: ReadTimeout"
     },
     {
       "id": "SRC-055",
@@ -642,7 +643,7 @@
       "url": "https://www.mosconsv.ru/",
       "status": "found",
       "pages": 4,
-      "events": 2,
+      "events": 4,
       "methods": [
         "dated_listing"
       ],
@@ -654,7 +655,7 @@
       "url": "https://kremlinpalace.org/",
       "status": "found",
       "pages": 4,
-      "events": 57,
+      "events": 37,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -668,7 +669,7 @@
       "url": "https://stanmus.ru/",
       "status": "found",
       "pages": 4,
-      "events": 82,
+      "events": 83,
       "methods": [
         "dated_listing"
       ],
@@ -893,7 +894,7 @@
       "url": "https://www.16tons.club/afisha/",
       "status": "found",
       "pages": 3,
-      "events": 1,
+      "events": 2,
       "methods": [
         "detail_dated_page"
       ],
@@ -938,7 +939,7 @@
       "url": "https://kozlovclub.ru/",
       "status": "found",
       "pages": 3,
-      "events": 31,
+      "events": 37,
       "methods": [
         "dated_listing"
       ],
@@ -1234,7 +1235,7 @@
       "name": "ГЭС-2",
       "url": "https://ges-2.org/?areas=exhibition&current_interval=future",
       "status": "no_events",
-      "pages": 6,
+      "pages": 3,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -1395,12 +1396,13 @@
       "id": "SRC-123",
       "name": "Музей музыки",
       "url": "https://music-museum.ru/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "A",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "status": "found",
+      "pages": 4,
+      "events": 1,
+      "methods": [
+        "dated_listing"
+      ],
+      "priority": "A"
     },
     {
       "id": "SRC-124",
@@ -1418,7 +1420,7 @@
       "name": "Политехнический музей",
       "url": "https://polymus.ru/",
       "status": "no_events",
-      "pages": 3,
+      "pages": 2,
       "events": 0,
       "methods": [],
       "priority": "A"
@@ -1829,12 +1831,13 @@
       "id": "SRC-164",
       "name": "Beat Film Festival",
       "url": "https://beatfilmfestival.ru/",
-      "status": "blocked",
-      "pages": 0,
-      "events": 0,
-      "methods": [],
-      "priority": "B",
-      "error": "robots.txt недоступен: ConnectTimeout"
+      "status": "found",
+      "pages": 3,
+      "events": 1,
+      "methods": [
+        "detail_dated_page"
+      ],
+      "priority": "B"
     },
     {
       "id": "SRC-165",
@@ -2133,9 +2136,10 @@
       "url": "https://alexandrinsky.ru/",
       "status": "found",
       "pages": 3,
-      "events": 65,
+      "events": 70,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "B"
     },
@@ -2266,13 +2270,12 @@
       "id": "SRC-205",
       "name": "Филармония имени Шостаковича",
       "url": "https://www.philharmonia.spb.ru/",
-      "status": "found",
-      "pages": 1,
-      "events": 1,
-      "methods": [
-        "dated_listing"
-      ],
-      "priority": "B"
+      "status": "blocked",
+      "pages": 0,
+      "events": 0,
+      "methods": [],
+      "priority": "B",
+      "error": "robots.txt недоступен: ConnectTimeout"
     },
     {
       "id": "SRC-206",
@@ -2397,7 +2400,7 @@
       "url": "https://drama.nnov.ru/",
       "status": "found",
       "pages": 2,
-      "events": 18,
+      "events": 19,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2467,7 +2470,7 @@
       "url": "https://www.dram-teatr.ru/",
       "status": "found",
       "pages": 3,
-      "events": 7,
+      "events": 9,
       "methods": [
         "dated_listing"
       ],
@@ -2490,9 +2493,10 @@
       "url": "https://filarmonia39.ru/",
       "status": "found",
       "pages": 2,
-      "events": 8,
+      "events": 10,
       "methods": [
-        "dated_listing"
+        "dated_listing",
+        "detail_dated_page"
       ],
       "priority": "C"
     },
@@ -2543,10 +2547,12 @@
       "id": "SRC-229",
       "name": "Шереметевский дворец / Музей музыки",
       "url": "https://theatremuseum.ru/",
-      "status": "no_events",
+      "status": "found",
       "pages": 2,
-      "events": 0,
-      "methods": [],
+      "events": 5,
+      "methods": [
+        "dated_listing"
+      ],
       "priority": "C"
     },
     {
@@ -2555,7 +2561,7 @@
       "url": "https://redkassa.ru/",
       "status": "found",
       "pages": 3,
-      "events": 65,
+      "events": 69,
       "methods": [
         "dated_listing",
         "detail_dated_page",
@@ -2569,7 +2575,7 @@
       "url": "https://concert.ru/",
       "status": "found",
       "pages": 2,
-      "events": 22,
+      "events": 28,
       "methods": [
         "dated_listing",
         "detail_dated_page"
@@ -2896,7 +2902,7 @@
       "url": "https://www.belcantofund.com/affiche/",
       "status": "found",
       "pages": 3,
-      "events": 17,
+      "events": 21,
       "methods": [
         "microdata"
       ],
